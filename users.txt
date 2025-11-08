@@ -1,0 +1,2 @@
+admin:1234:admin
+abhishek:@12343:user
